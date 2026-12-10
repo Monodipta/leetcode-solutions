@@ -2,7 +2,7 @@
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-monodipta--maity-FFA116?logo=leetcode&logoColor=white)](https://leetcode.com/u/monodipta-maity/)
 [![GitHub](https://img.shields.io/badge/GitHub-Monodipta-181717?logo=github&logoColor=white)](https://github.com/Monodipta)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-114-brightgreen)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-115-brightgreen)
 ![Synced with](https://img.shields.io/badge/Synced%20with-LeetHub%20AI-blue)
 
 My personal collection of LeetCode solutions, built up while preparing for coding interviews. Every problem I solve on LeetCode is pushed to this repository automatically using [LeetHub AI](https://github.com/gaulghost).
@@ -38,10 +38,10 @@ Folders are sorted by problem number, so you can jump straight to any problem.
 <!-- PROGRESS:START -->
 | Difficulty | Solved |
 |------------|:------:|
-| Easy       | 34 |
+| Easy       | 35 |
 | Medium     | 76 |
 | Hard       | 4 |
-| **Total**  | **114** |
+| **Total**  | **115** |
 <!-- PROGRESS:END -->
 
 ## Solved Problems
@@ -55,6 +55,7 @@ Folders are sorted by problem number, so you can jump straight to any problem.
 | 15 | [3Sum](./0015-3sum) | Medium | Java |
 | 16 | [3Sum Closest](./0016-3sum-closest) | Medium | Java |
 | 18 | [4Sum](./0018-4sum) | Medium | Java |
+| 20 | [Valid Parentheses](./0020-valid-parentheses) | Easy | - |
 | 26 | [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array) | Easy | Java |
 | 33 | [Search in Rotated Sorted Array](./0033-search-in-rotated-sorted-array) | Medium | Java |
 | 34 | [Find First and Last Position of Element in Sorted Array](./0034-find-first-and-last-position-of-element-in-sorted-array) | Medium | Java |
@@ -93,7 +94,7 @@ Folders are sorted by problem number, so you can jump straight to any problem.
 | 198 | [House Robber](./0198-house-robber) | Medium | Java |
 | 200 | [Number of Islands](./0200-number-of-islands) | Medium | Java |
 | 205 | [Isomorphic Strings](./0205-isomorphic-strings) | Easy | Java |
-| 207 | [Course Schedule](./0207-course-schedule) | Medium | - |
+| 207 | [Course Schedule](./0207-course-schedule) | Medium | Java |
 | 209 | [Minimum Size Subarray Sum](./0209-minimum-size-subarray-sum) | Medium | Java |
 | 213 | [House Robber II](./0213-house-robber-ii) | Medium | Java |
 | 215 | [Kth Largest Element in an Array](./0215-kth-largest-element-in-an-array) | Medium | Java |
