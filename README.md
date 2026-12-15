@@ -2,7 +2,7 @@
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-monodipta--maity-FFA116?logo=leetcode&logoColor=white)](https://leetcode.com/u/monodipta-maity/)
 [![GitHub](https://img.shields.io/badge/GitHub-Monodipta-181717?logo=github&logoColor=white)](https://github.com/Monodipta)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-117-brightgreen)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-118-brightgreen)
 ![Synced with](https://img.shields.io/badge/Synced%20with-LeetHub%20AI-blue)
 
 My personal collection of LeetCode solutions, built up while preparing for coding interviews. Every problem I solve on LeetCode is pushed to this repository automatically using [LeetHub AI](https://github.com/gaulghost).
@@ -39,9 +39,9 @@ Folders are sorted by problem number, so you can jump straight to any problem.
 | Difficulty | Solved |
 |------------|:------:|
 | Easy       | 35 |
-| Medium     | 78 |
+| Medium     | 79 |
 | Hard       | 4 |
-| **Total**  | **117** |
+| **Total**  | **118** |
 <!-- PROGRESS:END -->
 
 ## Solved Problems
@@ -143,7 +143,7 @@ Folders are sorted by problem number, so you can jump straight to any problem.
 | 704 | [Binary Search](./0704-binary-search) | Easy | Java |
 | 724 | [Find Pivot Index](./0724-find-pivot-index) | Easy | Java |
 | 733 | [Flood Fill](./0733-flood-fill) | Easy | Java |
-| 739 | [Daily Temperatures](./0739-daily-temperatures) | Medium | - |
+| 739 | [Daily Temperatures](./0739-daily-temperatures) | Medium | Java |
 | 746 | [Min Cost Climbing Stairs](./0746-min-cost-climbing-stairs) | Easy | Java |
 | 763 | [Partition Labels](./0763-partition-labels) | Medium | Java |
 | 785 | [Is Graph Bipartite?](./0785-is-graph-bipartite) | Medium | Java |
@@ -164,6 +164,7 @@ Folders are sorted by problem number, so you can jump straight to any problem.
 | 1438 | [Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](./1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) | Medium | Java |
 | 1480 | [Running Sum of 1d Array](./1480-running-sum-of-1d-array) | Easy | Java |
 | 1658 | [Minimum Operations to Reduce X to Zero](./1658-minimum-operations-to-reduce-x-to-zero) | Medium | Java |
+| 1679 | [Max Number of K-Sum Pairs](./1679-max-number-of-k-sum-pairs) | Medium | - |
 | 1732 | [Find the Highest Altitude](./1732-find-the-highest-altitude) | Easy | Java |
 | 1791 | [Find Center of Star Graph](./1791-find-center-of-star-graph) | Easy | Java |
 <!-- PROBLEMS:END -->
