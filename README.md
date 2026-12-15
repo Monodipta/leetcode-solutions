@@ -164,7 +164,7 @@ Folders are sorted by problem number, so you can jump straight to any problem.
 | 1438 | [Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](./1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) | Medium | Java |
 | 1480 | [Running Sum of 1d Array](./1480-running-sum-of-1d-array) | Easy | Java |
 | 1658 | [Minimum Operations to Reduce X to Zero](./1658-minimum-operations-to-reduce-x-to-zero) | Medium | Java |
-| 1679 | [Max Number of K-Sum Pairs](./1679-max-number-of-k-sum-pairs) | Medium | - |
+| 1679 | [Max Number of K-Sum Pairs](./1679-max-number-of-k-sum-pairs) | Medium | Java |
 | 1732 | [Find the Highest Altitude](./1732-find-the-highest-altitude) | Easy | Java |
 | 1791 | [Find Center of Star Graph](./1791-find-center-of-star-graph) | Easy | Java |
 <!-- PROBLEMS:END -->
