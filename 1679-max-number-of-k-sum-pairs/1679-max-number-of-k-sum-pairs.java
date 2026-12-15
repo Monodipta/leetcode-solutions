@@ -1,22 +1,29 @@
+import java.util.Arrays;
+
 class Solution {
     public int maxOperations(int[] nums, int k) {
-        Map<Integer,Integer> freq = new HashMap<>();
+        Arrays.sort(nums);
+        int left = 0;
+        int right = nums.length - 1;
+        int operations = 0;
 
-        int operations=0;
-
-        for(int num : nums){
-            int compliment  = k - num;
-
-            if(freq.getOrDefault(compliment,0)>0){
+        while (left < right) {
+            int sum = nums[left] + nums[right];
+            if (sum == k) {
                 operations++;
-                freq.put(compliment,freq.get(compliment)-1);
-            }else{
-                freq.put(num,freq.getOrDefault(num,0)+1);
+                left++;
+                right--;
+            } else if (sum < k) {
+                left++;
+            } else {
+                right--;
             }
         }
+
         return operations;
     }
 }
+
 
 // Synced seamlessly with LeetHub Pro
 // Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
