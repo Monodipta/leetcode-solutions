@@ -2,7 +2,7 @@
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-monodipta--maity-FFA116?logo=leetcode&logoColor=white)](https://leetcode.com/u/monodipta-maity/)
 [![GitHub](https://img.shields.io/badge/GitHub-Monodipta-181717?logo=github&logoColor=white)](https://github.com/Monodipta)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-120-brightgreen)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-121-brightgreen)
 ![Synced with](https://img.shields.io/badge/Synced%20with-LeetHub%20AI-blue)
 
 My personal collection of LeetCode solutions, built up while preparing for coding interviews. Every problem I solve on LeetCode is pushed to this repository automatically using [LeetHub AI](https://github.com/gaulghost).
@@ -39,9 +39,9 @@ Folders are sorted by problem number, so you can jump straight to any problem.
 | Difficulty | Solved |
 |------------|:------:|
 | Easy       | 36 |
-| Medium     | 80 |
+| Medium     | 81 |
 | Hard       | 4 |
-| **Total**  | **120** |
+| **Total**  | **121** |
 <!-- PROGRESS:END -->
 
 ## Solved Problems
@@ -164,7 +164,8 @@ Folders are sorted by problem number, so you can jump straight to any problem.
 | 1314 | [Matrix Block Sum](./1314-matrix-block-sum) | Medium | Java |
 | 1438 | [Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](./1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) | Medium | Java |
 | 1480 | [Running Sum of 1d Array](./1480-running-sum-of-1d-array) | Easy | Java |
-| 1539 | [Kth Missing Positive Number](./1539-kth-missing-positive-number) | Easy | - |
+| 1482 | [Minimum Number of Days to Make m Bouquets](./1482-minimum-number-of-days-to-make-m-bouquets) | Medium | - |
+| 1539 | [Kth Missing Positive Number](./1539-kth-missing-positive-number) | Easy | Java |
 | 1658 | [Minimum Operations to Reduce X to Zero](./1658-minimum-operations-to-reduce-x-to-zero) | Medium | Java |
 | 1679 | [Max Number of K-Sum Pairs](./1679-max-number-of-k-sum-pairs) | Medium | Java |
 | 1732 | [Find the Highest Altitude](./1732-find-the-highest-altitude) | Easy | Java |
