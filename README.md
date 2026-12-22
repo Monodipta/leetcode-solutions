@@ -2,7 +2,7 @@
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-monodipta--maity-FFA116?logo=leetcode&logoColor=white)](https://leetcode.com/u/monodipta-maity/)
 [![GitHub](https://img.shields.io/badge/GitHub-Monodipta-181717?logo=github&logoColor=white)](https://github.com/Monodipta)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-122-brightgreen)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-123-brightgreen)
 ![Synced with](https://img.shields.io/badge/Synced%20with-LeetHub%20AI-blue)
 
 My personal collection of LeetCode solutions, built up while preparing for coding interviews. Every problem I solve on LeetCode is pushed to this repository automatically using [LeetHub AI](https://github.com/gaulghost).
@@ -39,9 +39,9 @@ Folders are sorted by problem number, so you can jump straight to any problem.
 | Difficulty | Solved |
 |------------|:------:|
 | Easy       | 36 |
-| Medium     | 82 |
+| Medium     | 83 |
 | Hard       | 4 |
-| **Total**  | **122** |
+| **Total**  | **123** |
 <!-- PROGRESS:END -->
 
 ## Solved Problems
@@ -55,8 +55,9 @@ Folders are sorted by problem number, so you can jump straight to any problem.
 | 15 | [3Sum](./0015-3sum) | Medium | Java |
 | 16 | [3Sum Closest](./0016-3sum-closest) | Medium | Java |
 | 18 | [4Sum](./0018-4sum) | Medium | Java |
-| 19 | [Remove Nth Node From End of List](./0019-remove-nth-node-from-end-of-list) | Medium | - |
+| 19 | [Remove Nth Node From End of List](./0019-remove-nth-node-from-end-of-list) | Medium | Java |
 | 20 | [Valid Parentheses](./0020-valid-parentheses) | Easy | Java |
+| 24 | [Swap Nodes in Pairs](./0024-swap-nodes-in-pairs) | Medium | - |
 | 26 | [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array) | Easy | Java |
 | 33 | [Search in Rotated Sorted Array](./0033-search-in-rotated-sorted-array) | Medium | Java |
 | 34 | [Find First and Last Position of Element in Sorted Array](./0034-find-first-and-last-position-of-element-in-sorted-array) | Medium | Java |
