@@ -2,7 +2,7 @@
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-monodipta--maity-FFA116?logo=leetcode&logoColor=white)](https://leetcode.com/u/monodipta-maity/)
 [![GitHub](https://img.shields.io/badge/GitHub-Monodipta-181717?logo=github&logoColor=white)](https://github.com/Monodipta)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-125-brightgreen)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-126-brightgreen)
 ![Synced with](https://img.shields.io/badge/Synced%20with-LeetHub%20AI-blue)
 
 My personal collection of LeetCode solutions, built up while preparing for coding interviews. Every problem I solve on LeetCode is pushed to this repository automatically using [LeetHub AI](https://github.com/gaulghost).
@@ -39,9 +39,9 @@ Folders are sorted by problem number, so you can jump straight to any problem.
 | Difficulty | Solved |
 |------------|:------:|
 | Easy       | 36 |
-| Medium     | 85 |
+| Medium     | 86 |
 | Hard       | 4 |
-| **Total**  | **125** |
+| **Total**  | **126** |
 <!-- PROGRESS:END -->
 
 ## Solved Problems
@@ -95,6 +95,7 @@ Folders are sorted by problem number, so you can jump straight to any problem.
 | 167 | [Two Sum II - Input Array Is Sorted](./0167-two-sum-ii-input-array-is-sorted) | Medium | Java |
 | 179 | [Largest Number](./0179-largest-number) | Medium | Java |
 | 198 | [House Robber](./0198-house-robber) | Medium | Java |
+| 199 | [Binary Tree Right Side View](./0199-binary-tree-right-side-view) | Medium | - |
 | 200 | [Number of Islands](./0200-number-of-islands) | Medium | Java |
 | 205 | [Isomorphic Strings](./0205-isomorphic-strings) | Easy | Java |
 | 207 | [Course Schedule](./0207-course-schedule) | Medium | Java |
@@ -152,7 +153,7 @@ Folders are sorted by problem number, so you can jump straight to any problem.
 | 785 | [Is Graph Bipartite?](./0785-is-graph-bipartite) | Medium | Java |
 | 875 | [Koko Eating Bananas](./0875-koko-eating-bananas) | Medium | Java |
 | 881 | [Boats to Save People](./0881-boats-to-save-people) | Medium | Java |
-| 901 | [Online Stock Span](./0901-online-stock-span) | Medium | - |
+| 901 | [Online Stock Span](./0901-online-stock-span) | Medium | Java |
 | 904 | [Fruit Into Baskets](./0904-fruit-into-baskets) | Medium | Java |
 | 905 | [Sort Array By Parity](./0905-sort-array-by-parity) | Easy | Java |
 | 912 | [Sort an Array](./0912-sort-an-array) | Medium | Java |
