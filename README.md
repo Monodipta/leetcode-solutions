@@ -2,7 +2,7 @@
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-monodipta--maity-FFA116?logo=leetcode&logoColor=white)](https://leetcode.com/u/monodipta-maity/)
 [![GitHub](https://img.shields.io/badge/GitHub-Monodipta-181717?logo=github&logoColor=white)](https://github.com/Monodipta)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-124-brightgreen)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-125-brightgreen)
 ![Synced with](https://img.shields.io/badge/Synced%20with-LeetHub%20AI-blue)
 
 My personal collection of LeetCode solutions, built up while preparing for coding interviews. Every problem I solve on LeetCode is pushed to this repository automatically using [LeetHub AI](https://github.com/gaulghost).
@@ -39,9 +39,9 @@ Folders are sorted by problem number, so you can jump straight to any problem.
 | Difficulty | Solved |
 |------------|:------:|
 | Easy       | 36 |
-| Medium     | 84 |
+| Medium     | 85 |
 | Hard       | 4 |
-| **Total**  | **124** |
+| **Total**  | **125** |
 <!-- PROGRESS:END -->
 
 ## Solved Problems
@@ -128,7 +128,7 @@ Folders are sorted by problem number, so you can jump straight to any problem.
 | 473 | [Matchsticks to Square](./0473-matchsticks-to-square) | Medium | Java |
 | 474 | [Ones and Zeroes](./0474-ones-and-zeroes) | Medium | Java |
 | 494 | [Target Sum](./0494-target-sum) | Medium | Java |
-| 503 | [Next Greater Element II](./0503-next-greater-element-ii) | Medium | - |
+| 503 | [Next Greater Element II](./0503-next-greater-element-ii) | Medium | Java |
 | 509 | [Fibonacci Number](./0509-fibonacci-number) | Easy | Java |
 | 516 | [Longest Palindromic Subsequence](./0516-longest-palindromic-subsequence) | Medium | Java |
 | 518 | [Coin Change II](./0518-coin-change-ii) | Medium | Java |
@@ -152,6 +152,7 @@ Folders are sorted by problem number, so you can jump straight to any problem.
 | 785 | [Is Graph Bipartite?](./0785-is-graph-bipartite) | Medium | Java |
 | 875 | [Koko Eating Bananas](./0875-koko-eating-bananas) | Medium | Java |
 | 881 | [Boats to Save People](./0881-boats-to-save-people) | Medium | Java |
+| 901 | [Online Stock Span](./0901-online-stock-span) | Medium | - |
 | 904 | [Fruit Into Baskets](./0904-fruit-into-baskets) | Medium | Java |
 | 905 | [Sort Array By Parity](./0905-sort-array-by-parity) | Easy | Java |
 | 912 | [Sort an Array](./0912-sort-an-array) | Medium | Java |
