@@ -2,7 +2,7 @@
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-monodipta--maity-FFA116?logo=leetcode&logoColor=white)](https://leetcode.com/u/monodipta-maity/)
 [![GitHub](https://img.shields.io/badge/GitHub-Monodipta-181717?logo=github&logoColor=white)](https://github.com/Monodipta)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-130-brightgreen)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-131-brightgreen)
 ![Synced with](https://img.shields.io/badge/Synced%20with-LeetHub%20AI-blue)
 
 My personal collection of LeetCode solutions, built up while preparing for coding interviews. Every problem I solve on LeetCode is pushed to this repository automatically using [LeetHub AI](https://github.com/gaulghost).
@@ -39,9 +39,9 @@ Folders are sorted by problem number, so you can jump straight to any problem.
 | Difficulty | Solved |
 |------------|:------:|
 | Easy       | 36 |
-| Medium     | 90 |
+| Medium     | 91 |
 | Hard       | 4 |
-| **Total**  | **130** |
+| **Total**  | **131** |
 <!-- PROGRESS:END -->
 
 ## Solved Problems
@@ -179,6 +179,7 @@ Folders are sorted by problem number, so you can jump straight to any problem.
 | 1679 | [Max Number of K-Sum Pairs](./1679-max-number-of-k-sum-pairs) | Medium | Java |
 | 1732 | [Find the Highest Altitude](./1732-find-the-highest-altitude) | Easy | Java |
 | 1791 | [Find Center of Star Graph](./1791-find-center-of-star-graph) | Easy | Java |
+| 3163 | [String Compression](./3163-string-compression) | Medium | Java |
 <!-- PROBLEMS:END -->
 
 ## How This Repo Works
