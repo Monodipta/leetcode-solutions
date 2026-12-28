@@ -2,7 +2,7 @@
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-monodipta--maity-FFA116?logo=leetcode&logoColor=white)](https://leetcode.com/u/monodipta-maity/)
 [![GitHub](https://img.shields.io/badge/GitHub-Monodipta-181717?logo=github&logoColor=white)](https://github.com/Monodipta)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-129-brightgreen)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-130-brightgreen)
 ![Synced with](https://img.shields.io/badge/Synced%20with-LeetHub%20AI-blue)
 
 My personal collection of LeetCode solutions, built up while preparing for coding interviews. Every problem I solve on LeetCode is pushed to this repository automatically using [LeetHub AI](https://github.com/gaulghost).
@@ -39,9 +39,9 @@ Folders are sorted by problem number, so you can jump straight to any problem.
 | Difficulty | Solved |
 |------------|:------:|
 | Easy       | 36 |
-| Medium     | 89 |
+| Medium     | 90 |
 | Hard       | 4 |
-| **Total**  | **129** |
+| **Total**  | **130** |
 <!-- PROGRESS:END -->
 
 ## Solved Problems
@@ -86,7 +86,7 @@ Folders are sorted by problem number, so you can jump straight to any problem.
 | 123 | [Best Time to Buy and Sell Stock III](./0123-best-time-to-buy-and-sell-stock-iii) | Hard | Java |
 | 125 | [Valid Palindrome](./0125-valid-palindrome) | Easy | Java |
 | 128 | [Longest Consecutive Sequence](./0128-longest-consecutive-sequence) | Medium | Java |
-| 130 | [Surrounded Regions](./0130-surrounded-regions) | Medium | - |
+| 130 | [Surrounded Regions](./0130-surrounded-regions) | Medium | Java |
 | 133 | [Clone Graph](./0133-clone-graph) | Medium | Java |
 | 134 | [Gas Station](./0134-gas-station) | Medium | Java |
 | 148 | [Sort List](./0148-sort-list) | Medium | Java |
@@ -127,6 +127,7 @@ Folders are sorted by problem number, so you can jump straight to any problem.
 | 424 | [Longest Repeating Character Replacement](./0424-longest-repeating-character-replacement) | Medium | Java |
 | 435 | [Non-overlapping Intervals](./0435-non-overlapping-intervals) | Medium | Java |
 | 438 | [Find All Anagrams in a String](./0438-find-all-anagrams-in-a-string) | Medium | Java |
+| 451 | [Sort Characters By Frequency](./0451-sort-characters-by-frequency) | Medium | Java |
 | 452 | [Minimum Number of Arrows to Burst Balloons](./0452-minimum-number-of-arrows-to-burst-balloons) | Medium | Java |
 | 454 | [4Sum II](./0454-4sum-ii) | Medium | Java |
 | 473 | [Matchsticks to Square](./0473-matchsticks-to-square) | Medium | Java |
